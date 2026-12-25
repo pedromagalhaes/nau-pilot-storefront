@@ -10,7 +10,7 @@ const products = computed(() =>
   <main>
     <h1>Fern Stationery</h1>
     <label for="search">Search the catalogue</label>
-    <input id="search" v-model="query" type="search" />
+    <input id="search" v-model="query" type="search" placeholder="Try Ink pen" />
     <ul v-if="products.length">
       <li v-for="name in products" :key="name">{{ name }}</li>
     </ul>
